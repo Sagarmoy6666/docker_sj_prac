@@ -17,4 +17,5 @@ RUN Docker
 
 docker run hello-world
 
+<img width="1344" height="650" alt="Tab 1 widget" src="https://github.com/user-attachments/assets/cd6ca8ab-1442-413d-b672-186bf8d187ca" />
 
