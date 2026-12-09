@@ -12,6 +12,8 @@ sudo apt install -y docker.io git
 sudo systemctl enable --now docker
 systemctl status docker
 sudo usermod -aG docker ubuntu
+or
+sudo usermod -aG docker $USER
 sudo systemctl restart docker
 docker version
 docker info
